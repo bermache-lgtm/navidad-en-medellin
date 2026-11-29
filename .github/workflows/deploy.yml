@@ -21,7 +21,7 @@ jobs:
       - name: Descomprimir la web
         run: |
           mkdir -p _tmp _site
-          unzip -q navidad-en-medellin.zip -d _tmp
+          unzip -q *.zip -d _tmp
           cp -r "$(dirname "$(find _tmp -name index.html | head -1)")"/. _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
